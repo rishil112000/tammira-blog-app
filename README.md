@@ -278,4 +278,5 @@ The `next.config.js` includes:
 ### Tailwind Configuration
 Custom color palette and responsive breakpoints configured in `tailwind.config.js`
 
+
 ---
